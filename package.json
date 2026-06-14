@@ -1,0 +1,957 @@
+{
+  "name": "monkeytype-themes",
+  "displayName": "Monkeytype Themes UNOFFICIAL",
+  "description": "Unofficial port of the Monkeytype themes for VS Code",
+  "version": "0.0.5",
+  "license": "MIT",
+  "icon": "icon.png",
+  "publisher": "roboroaster",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Monkeytype - 8008",
+        "uiTheme": "vs-dark",
+        "path": "./themes/8008-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - 9009",
+        "uiTheme": "vs",
+        "path": "./themes/9009-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - 80s After Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/80s_after_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Aether",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aether-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Alduin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/alduin-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Alpine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/alpine-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Anti Hero",
+        "uiTheme": "vs-dark",
+        "path": "./themes/anti_hero-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Arch",
+        "uiTheme": "vs-dark",
+        "path": "./themes/arch-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aurora-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Beach",
+        "uiTheme": "vs",
+        "path": "./themes/beach-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Bento",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bento-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Bingsu",
+        "uiTheme": "vs",
+        "path": "./themes/bingsu-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Bliss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bliss-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Blue Dolphin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blue_dolphin-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Blueberry Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blueberry_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Blueberry Light",
+        "uiTheme": "vs",
+        "path": "./themes/blueberry_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Botanical",
+        "uiTheme": "vs",
+        "path": "./themes/botanical-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Bouquet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bouquet-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Breeze",
+        "uiTheme": "vs",
+        "path": "./themes/breeze-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Bushido",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bushido-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Cafe",
+        "uiTheme": "vs",
+        "path": "./themes/cafe-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Camping",
+        "uiTheme": "vs",
+        "path": "./themes/camping-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Carbon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carbon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Catppuccin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/catppuccin-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Chaos Theory",
+        "uiTheme": "vs-dark",
+        "path": "./themes/chaos_theory-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Cheesecake",
+        "uiTheme": "vs",
+        "path": "./themes/cheesecake-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Cherry Blossom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cherry_blossom-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Comfy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/comfy-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Copper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/copper-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Creamsicle",
+        "uiTheme": "vs",
+        "path": "./themes/creamsicle-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Cy Red",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cy_red-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Cyberspace",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cyberspace-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dark Magic Girl",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark_magic_girl-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dark Note",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark_note-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Darling",
+        "uiTheme": "vs",
+        "path": "./themes/darling-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Deku",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deku-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Desert Oasis",
+        "uiTheme": "vs",
+        "path": "./themes/desert_oasis-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dev",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dev-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Diner",
+        "uiTheme": "vs-dark",
+        "path": "./themes/diner-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dino",
+        "uiTheme": "vs",
+        "path": "./themes/dino-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Discord",
+        "uiTheme": "vs-dark",
+        "path": "./themes/discord-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dmg",
+        "uiTheme": "vs",
+        "path": "./themes/dmg-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dollar",
+        "uiTheme": "vs",
+        "path": "./themes/dollar-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dots",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dots-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dracula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dracula-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Drowning",
+        "uiTheme": "vs-dark",
+        "path": "./themes/drowning-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Dualshot",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dualshot-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Earthsong",
+        "uiTheme": "vs-dark",
+        "path": "./themes/earthsong-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Everblush",
+        "uiTheme": "vs-dark",
+        "path": "./themes/everblush-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Evil Eye",
+        "uiTheme": "vs-dark",
+        "path": "./themes/evil_eye-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Ez Mode",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ez_mode-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Fire",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fire-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Fledgling",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fledgling-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Fleuriste",
+        "uiTheme": "vs",
+        "path": "./themes/fleuriste-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Floret",
+        "uiTheme": "vs-dark",
+        "path": "./themes/floret-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Froyo",
+        "uiTheme": "vs",
+        "path": "./themes/froyo-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Frozen Llama",
+        "uiTheme": "vs",
+        "path": "./themes/frozen_llama-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Fruit Chew",
+        "uiTheme": "vs",
+        "path": "./themes/fruit_chew-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Fundamentals",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fundamentals-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Future Funk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/future_funk-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Github",
+        "uiTheme": "vs-dark",
+        "path": "./themes/github-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Godspeed",
+        "uiTheme": "vs",
+        "path": "./themes/godspeed-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Graen",
+        "uiTheme": "vs-dark",
+        "path": "./themes/graen-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Grand Prix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/grand_prix-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Grape",
+        "uiTheme": "vs-dark",
+        "path": "./themes/grape-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Gruvbox Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gruvbox_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Gruvbox Light",
+        "uiTheme": "vs",
+        "path": "./themes/gruvbox_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Hammerhead",
+        "uiTheme": "vs-dark",
+        "path": "./themes/hammerhead-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Hanok",
+        "uiTheme": "vs",
+        "path": "./themes/hanok-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Hedge",
+        "uiTheme": "vs-dark",
+        "path": "./themes/hedge-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Honey",
+        "uiTheme": "vs",
+        "path": "./themes/honey-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Horizon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/horizon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Husqy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/husqy-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Iceberg Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/iceberg_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Iceberg Light",
+        "uiTheme": "vs",
+        "path": "./themes/iceberg_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Incognito",
+        "uiTheme": "vs-dark",
+        "path": "./themes/incognito-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Ishtar",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ishtar-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Iv Clover",
+        "uiTheme": "vs",
+        "path": "./themes/iv_clover-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Iv Spade",
+        "uiTheme": "vs-dark",
+        "path": "./themes/iv_spade-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Joker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/joker-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Laser",
+        "uiTheme": "vs-dark",
+        "path": "./themes/laser-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Lavender",
+        "uiTheme": "vs",
+        "path": "./themes/lavender-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Leather",
+        "uiTheme": "vs-dark",
+        "path": "./themes/leather-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Lil Dragon",
+        "uiTheme": "vs",
+        "path": "./themes/lil_dragon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Lilac Mist",
+        "uiTheme": "vs",
+        "path": "./themes/lilac_mist-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Lime",
+        "uiTheme": "vs",
+        "path": "./themes/lime-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Luna",
+        "uiTheme": "vs-dark",
+        "path": "./themes/luna-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Macroblank",
+        "uiTheme": "vs",
+        "path": "./themes/macroblank-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Magic Girl",
+        "uiTheme": "vs",
+        "path": "./themes/magic_girl-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mashu",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mashu-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Matcha Moccha",
+        "uiTheme": "vs-dark",
+        "path": "./themes/matcha_moccha-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Material",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Matrix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/matrix-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Menthol",
+        "uiTheme": "vs",
+        "path": "./themes/menthol-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Metaverse",
+        "uiTheme": "vs-dark",
+        "path": "./themes/metaverse-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Metropolis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/metropolis-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mexican",
+        "uiTheme": "vs",
+        "path": "./themes/mexican-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Miami",
+        "uiTheme": "vs-dark",
+        "path": "./themes/miami-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Miami Nights",
+        "uiTheme": "vs-dark",
+        "path": "./themes/miami_nights-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Milkshake",
+        "uiTheme": "vs",
+        "path": "./themes/milkshake-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mint-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mizu",
+        "uiTheme": "vs",
+        "path": "./themes/mizu-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Modern Dolch",
+        "uiTheme": "vs-dark",
+        "path": "./themes/modern_dolch-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Modern Dolch Light",
+        "uiTheme": "vs",
+        "path": "./themes/modern_dolch_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Modern Ink",
+        "uiTheme": "vs",
+        "path": "./themes/modern_ink-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Monokai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/monokai-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Moonlight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/moonlight-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mountain",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mountain-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Mr Sleeves",
+        "uiTheme": "vs",
+        "path": "./themes/mr_sleeves-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Ms Cupcakes",
+        "uiTheme": "vs",
+        "path": "./themes/ms_cupcakes-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Muted",
+        "uiTheme": "vs-dark",
+        "path": "./themes/muted-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Nautilus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nautilus-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nebula-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Night Runner",
+        "uiTheme": "vs-dark",
+        "path": "./themes/night_runner-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Nord",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nord-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Nord Light",
+        "uiTheme": "vs",
+        "path": "./themes/nord_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Norse",
+        "uiTheme": "vs-dark",
+        "path": "./themes/norse-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Oblivion",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oblivion-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Olive",
+        "uiTheme": "vs",
+        "path": "./themes/olive-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Olivia",
+        "uiTheme": "vs-dark",
+        "path": "./themes/olivia-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Onedark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/onedark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Our Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/our_theme-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Pale Nimbus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pale_nimbus-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Paper",
+        "uiTheme": "vs",
+        "path": "./themes/paper-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Passion Fruit",
+        "uiTheme": "vs-dark",
+        "path": "./themes/passion_fruit-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Pastel",
+        "uiTheme": "vs",
+        "path": "./themes/pastel-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Peach Blossom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/peach_blossom-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Peaches",
+        "uiTheme": "vs",
+        "path": "./themes/peaches-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Phantom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/phantom-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Pink Lemonade",
+        "uiTheme": "vs",
+        "path": "./themes/pink_lemonade-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Pulse",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pulse-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Purpleish",
+        "uiTheme": "vs-dark",
+        "path": "./themes/purpleish-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rainbow Trail",
+        "uiTheme": "vs",
+        "path": "./themes/rainbow_trail-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Red Dragon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/red_dragon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Red Samurai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/red_samurai-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Repose Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/repose_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Repose Light",
+        "uiTheme": "vs",
+        "path": "./themes/repose_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Retro",
+        "uiTheme": "vs",
+        "path": "./themes/retro-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Retrocast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/retrocast-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rgb",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rgb-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rose Pine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rose_pine-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rose Pine Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/rose_pine_dawn-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rose Pine Moon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rose_pine_moon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Rudy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rudy-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Ryujinscales",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ryujinscales-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Serika",
+        "uiTheme": "vs",
+        "path": "./themes/serika-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Serika Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/serika_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Sewing Tin",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sewing_tin-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Sewing Tin Light",
+        "uiTheme": "vs",
+        "path": "./themes/sewing_tin_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Shadow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shadow-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Shoko",
+        "uiTheme": "vs",
+        "path": "./themes/shoko-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Slambook",
+        "uiTheme": "vs",
+        "path": "./themes/slambook-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Snes",
+        "uiTheme": "vs",
+        "path": "./themes/snes-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Soaring Skies",
+        "uiTheme": "vs",
+        "path": "./themes/soaring_skies-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Solarized Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/solarized_dark-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Solarized Light",
+        "uiTheme": "vs",
+        "path": "./themes/solarized_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Solarized Osaka",
+        "uiTheme": "vs-dark",
+        "path": "./themes/solarized_osaka-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Sonokai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sonokai-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Spiderman",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spiderman-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Stealth",
+        "uiTheme": "vs-dark",
+        "path": "./themes/stealth-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Strawberry",
+        "uiTheme": "vs",
+        "path": "./themes/strawberry-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Striker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/striker-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Suisei",
+        "uiTheme": "vs-dark",
+        "path": "./themes/suisei-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sunset-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Superuser",
+        "uiTheme": "vs-dark",
+        "path": "./themes/superuser-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Sweden",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sweden-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Tangerine",
+        "uiTheme": "vs",
+        "path": "./themes/tangerine-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Taro",
+        "uiTheme": "vs",
+        "path": "./themes/taro-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Terminal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/terminal-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Terra",
+        "uiTheme": "vs-dark",
+        "path": "./themes/terra-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Terrazzo",
+        "uiTheme": "vs",
+        "path": "./themes/terrazzo-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Terror Below",
+        "uiTheme": "vs-dark",
+        "path": "./themes/terror_below-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Tiramisu",
+        "uiTheme": "vs",
+        "path": "./themes/tiramisu-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Trackday",
+        "uiTheme": "vs-dark",
+        "path": "./themes/trackday-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Trance",
+        "uiTheme": "vs-dark",
+        "path": "./themes/trance-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Tron Orange",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tron_orange-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Vaporwave",
+        "uiTheme": "vs",
+        "path": "./themes/vaporwave-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Vesper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vesper-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Vesper Light",
+        "uiTheme": "vs",
+        "path": "./themes/vesper_light-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Viridescent",
+        "uiTheme": "vs-dark",
+        "path": "./themes/viridescent-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Voc",
+        "uiTheme": "vs-dark",
+        "path": "./themes/voc-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Vscode",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vscode-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Watermelon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/watermelon-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Wavez",
+        "uiTheme": "vs-dark",
+        "path": "./themes/wavez-color-theme.json"
+      },
+      {
+        "label": "Monkeytype - Witch Girl",
+        "uiTheme": "vs",
+        "path": "./themes/witch_girl-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build:themes": "node scripts/build-themes.js"
+  }
+}
