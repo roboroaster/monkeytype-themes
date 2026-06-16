@@ -2,7 +2,7 @@
   "name": "monkeytype-themes",
   "displayName": "Monkeytype Themes UNOFFICIAL",
   "description": "Unofficial port of the Monkeytype themes for VS Code",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "license": "MIT",
   "icon": "icon.png",
   "publisher": "roboroaster",

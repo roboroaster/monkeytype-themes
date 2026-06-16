@@ -26,10 +26,20 @@
     "tab.inactiveForeground": "#408e7b",
     "panel.background": "#173f35",
     "panelTitle.activeForeground": "#eaa09c",
-    "editorLineNumber.foreground": "#1f4e43",
+    "editorLineNumber.foreground": "#e9e0d266",
     "editorLineNumber.activeForeground": "#eaa09c",
-    "editorIndentGuide.background": "#1f4e43",
-    "editorIndentGuide.activeBackground": "#408e7b"
+    "editorIndentGuide.background": "#408e7b66",
+    "editorIndentGuide.activeBackground": "#408e7b",
+    "editorWidget.background": "#173f35",
+    "editorWidget.border": "#408e7b",
+    "editorHoverWidget.background": "#173f35",
+    "editorHoverWidget.border": "#408e7b",
+    "editorHoverWidget.foreground": "#e9e0d2",
+    "editorSuggestWidget.background": "#173f35",
+    "editorSuggestWidget.border": "#408e7b",
+    "editorSuggestWidget.foreground": "#e9e0d2",
+    "editorSuggestWidget.highlightForeground": "#eaa09c",
+    "editorSuggestWidget.selectedBackground": "#408e7b40"
   },
   "tokenColors": [
     {

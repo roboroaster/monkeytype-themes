@@ -24,6 +24,14 @@ function generateThemeJson(name, colors) {
     const subColor = colors.sub || '#646669';
     const subAltColor = colors.subAlt || subColor;
     const textColor = colors.text || '#d1d0c5';
+
+    function addOpacity(hex, opacity) {
+        if (!hex.startsWith('#')) return hex;
+        let c = hex.substring(1);
+        if (c.length === 3) c = c.split('').map(x => x+x).join('');
+        if (c.length === 8) c = c.substring(0, 6);
+        return '#' + c + opacity;
+    }
     const caretColor = colors.caret || mainColor;
     const errorColor = colors.error || '#ca4754';
     const errorExtraColor = colors.errorExtra || '#7e2a33';
@@ -56,10 +64,20 @@ function generateThemeJson(name, colors) {
             "tab.inactiveForeground": subColor,
             "panel.background": bgColor,
             "panelTitle.activeForeground": mainColor,
-            "editorLineNumber.foreground": subAltColor,
+            "editorLineNumber.foreground": addOpacity(textColor, '66'),
             "editorLineNumber.activeForeground": mainColor,
-            "editorIndentGuide.background": subAltColor,
-            "editorIndentGuide.activeBackground": subColor
+            "editorIndentGuide.background": addOpacity(subColor, '66'),
+            "editorIndentGuide.activeBackground": subColor,
+            "editorWidget.background": bgColor,
+            "editorWidget.border": subColor,
+            "editorHoverWidget.background": bgColor,
+            "editorHoverWidget.border": subColor,
+            "editorHoverWidget.foreground": textColor,
+            "editorSuggestWidget.background": bgColor,
+            "editorSuggestWidget.border": subColor,
+            "editorSuggestWidget.foreground": textColor,
+            "editorSuggestWidget.highlightForeground": mainColor,
+            "editorSuggestWidget.selectedBackground": addOpacity(subColor, '40')
         },
         "tokenColors": [
             {
@@ -166,7 +184,6 @@ async function main() {
         console.log(`Successfully generated ${count} themes. Updating package.json...`);
 
         const packageJson = JSON.parse(fs.readFileSync(PACKAGE_JSON_PATH, 'utf-8'));
-        packageJson.version = "0.0.5";
         packageJson.engines = { "vscode": "^1.60.0" };
         packageJson.contributes.themes = contributesThemes;
         fs.writeFileSync(PACKAGE_JSON_PATH, JSON.stringify(packageJson, null, 2));
